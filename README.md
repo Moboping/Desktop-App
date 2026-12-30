@@ -4,7 +4,7 @@
 
 <img src="images/main-off.png" alt="MoboPing - disconnected" width="300"> &nbsp;&nbsp; <img src="images/main-on.png" alt="MoboPing - connected" width="300">
 
-**[دانلود آخرین نسخه / Download latest version](https://github.com/Alighandchi/MoboPing/releases/latest)**
+**[دانلود آخرین نسخه / Download latest version](https://github.com/Moboping/Desktop-App/releases/latest)**
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ### دانلود و نصب
 
-1. از صفحه‌ی [Releases](https://github.com/Alighandchi/MoboPing/releases/latest) آخرین فایل **`MoboPing-Setup-x.y.z.exe`** را دانلود کنید.
+1. از صفحه‌ی [Releases](https://github.com/Moboping/Desktop-App/releases/latest) آخرین فایل **`MoboPing-Setup-x.y.z.exe`** را دانلود کنید.
 2. فایل دانلود شده را اجرا کنید. ویندوز ممکن است درخواست دسترسی مدیر (UAC) نشان دهد؛ آن را تأیید کنید.
 3. مراحل نصب را تا پایان دنبال کنید و سپس MoboPing را باز کنید.
 4. با **شناسه‌ی اشتراک** (Subscription ID) یا لینک اشتراک خود وارد شوید.
@@ -69,7 +69,7 @@
 
 ### Download and install
 
-1. Open the [Releases](https://github.com/Alighandchi/MoboPing/releases/latest) page and download the latest **`MoboPing-Setup-x.y.z.exe`**.
+1. Open the [Releases](https://github.com/Moboping/Desktop-App/releases/latest) page and download the latest **`MoboPing-Setup-x.y.z.exe`**.
 2. Run the file. Windows may ask for administrator permission (UAC); accept it.
 3. Follow the installer steps to the end, then start MoboPing.
 4. Sign in with your **Subscription ID** or your subscription link.
