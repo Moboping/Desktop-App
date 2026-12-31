@@ -10,7 +10,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Moboping/Desktop-App/releases/download/v4.1.45/MoboPing-Portable-4.1.45.zip",
-            "hash": "7e4da786a333be03cf2d4bea513b3c809b3b79e64a12f749fa05cc53e7e74e7e"
+            "hash": "862b0d8a56bd73093ec9b77611bdebbaecc9f978c27ea34d9b73b4c1ac7c1d7d"
         }
     },
     "bin": "MoboPing.exe",
