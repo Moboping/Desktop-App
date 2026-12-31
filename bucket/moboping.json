@@ -1,5 +1,5 @@
 {
-    "version": "4.1.44",
+    "version": "4.1.45",
     "description": "MoboPing VPN client for Windows",
     "homepage": "https://github.com/Moboping/Desktop-App",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Run MoboPing as administrator to use TUN mode.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Moboping/Desktop-App/releases/download/v4.1.44/MoboPing-Portable-4.1.44.zip",
-            "hash": "672d9f0564e1d0a3f9fb1c2d958c6d4790cef9335a7aec4d7e46c8f656824f33"
+            "url": "https://github.com/Moboping/Desktop-App/releases/download/v4.1.45/MoboPing-Portable-4.1.45.zip",
+            "hash": "862b0d8a56bd73093ec9b77611bdebbaecc9f978c27ea34d9b73b4c1ac7c1d7d"
         }
     },
     "bin": "MoboPing.exe",
